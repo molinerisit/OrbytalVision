@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flux Docs</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      }
+      body {
+        margin: 0;
+        padding: 2rem;
+        max-width: 920px;
+      }
+      h1 { margin-bottom: 0.25rem; }
+      p { line-height: 1.55; }
+      .card {
+        border: 1px solid #8884;
+        border-radius: 12px;
+        padding: 1rem 1.25rem;
+        margin-bottom: 1rem;
+      }
+      code {
+        background: #8882;
+        padding: 0.1rem 0.35rem;
+        border-radius: 6px;
+      }
+      ul { line-height: 1.6; }
+    </style>
+  </head>
+  <body>
+    <h1>Flux — Documentación pública</h1>
+    <p>
+      Este sitio está desplegado en GitHub Pages para centralizar visión de producto,
+      arquitectura y roadmap del MVP.
+    </p>
+
+    <div class="card">
+      <h2>Qué incluye Flux</h2>
+      <ul>
+        <li>Fichaje (clock in / clock out)</li>
+        <li>Control horario y asistencia</li>
+        <li>Gestión de empleados y ausencias</li>
+        <li>Reportes operativos y auditoría</li>
+        <li>Alertas con IA (fase incremental)</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Documentos del repo</h2>
+      <p>
+        Los documentos fuente viven en <code>/docs</code>. Si querés, el próximo paso
+        es convertirlos a HTML automático para que el sitio publique el contenido completo.
+      </p>
+      <ul>
+        <li>PRD v1</li>
+        <li>Arquitectura técnica v1</li>
+        <li>ADR-001 multi-tenant</li>
+        <li>Sprint backlog 1 y 2</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Nota técnica</h2>
+      <p>
+        GitHub Pages sirve contenido estático. El backend Node/Express de Flux debe desplegarse
+        en una plataforma de runtime (Render, Railway, Fly.io, etc.).
+      </p>
+    </div>
+  </body>
+</html>
